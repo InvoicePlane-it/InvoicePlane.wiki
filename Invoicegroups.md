@@ -6,25 +6,25 @@ These default groups can be customized and any number of new groups can be creat
 
 The Prefix can be a custom alpha-numeric identifier which is prefixed to each ID.
 
----
+===
 
 **Next ID**
 
 The Next ID is used to determine the next ID in the series.
 
----
+===
 
 **Left Pad**
 
 Left Pad can be used to left pad the ID with a specified number of zeros.
 
----
+===
 
 **Year Prefix**
 
 Year Prefix can be used to prefix the ID with the year (yyyy).
 
----
+===
 
 **Month Prefix**
 
