@@ -39,6 +39,6 @@ Please follow the instructions at the [wiki page](Migrate-from-FI).
 
 ### System
 * [Custom Fields](Customfields)
-* [Importing Data](Importing_Data)
+* [Importing Data](Importing-Data)
 * [Invoice Groups](Invoicegroups)
 * [Localization](Localization)
