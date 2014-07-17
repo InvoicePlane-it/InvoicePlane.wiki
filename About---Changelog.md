@@ -1,1 +1,0 @@
-**v1.0.0** - Initial version, released 07/12/2014
