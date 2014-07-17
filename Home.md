@@ -2,12 +2,18 @@
 
 **InvoicePlane is a self-hosted open source application for managing your quotes, invoices, clients and payments.**  
 
-For support please consult this wiki or the [FAQ](Support/FAQ) page or visit the [official forums](http://forums.invoiceplane.com/).   
-If you can't solve your problem [sign up](https://github.com/join) to submit an issue.  
+Download of the latest stable version: **[1.0.0](https://github.com/InvoicePlane/InvoicePlane/archive/master.zip)**
 
+### Support
+For support please consult this wiki or the [FAQ](Support/FAQ) page or visit the [official forums](http://forums.invoiceplane.com/).   
+If you can't solve your problem please post it to the forums or submit an issue here.  
+
+### Development
 If you want to help developing take a look at the [Developing](About/Development) page.
 
-Download of the latest stable version: **[1.0.0](https://github.com/InvoicePlane/InvoicePlane/archive/master.zip)**
+#### Move from FusionInvoice to InvoicePlane
+You are able to move from FusionInvoice v1.x to InvoicePlane.  
+Please follow the instructions at the [wiki page](About/Moving-from-FI).
 
 ---
 
