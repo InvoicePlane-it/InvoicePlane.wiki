@@ -13,7 +13,7 @@ If you want to help developing take a look at the [Developing](Development) page
 
 #### Move from FusionInvoice to InvoicePlane
 You are able to move from FusionInvoice v1.x to InvoicePlane.  
-Please follow the instructions at the [wiki page](Moving-from-FI).
+Please follow the instructions at the [wiki page](Migrate-from-FI).
 
 ---
 
