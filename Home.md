@@ -19,7 +19,7 @@ Please follow the instructions at the [wiki page](Migrate-from-FI).
 
 ### About InvoicePlane
 * [Requirements](About---Requirements)
-* [Help Developing](About---Development)
+* [Help Developing](Development)
 * [Changelog](About---Changelog)
 * [License](About---License)
 
