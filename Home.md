@@ -13,32 +13,32 @@ If you want to help developing take a look at the [Developing](Development) page
 
 #### Move from FusionInvoice to InvoicePlane
 You are able to move from FusionInvoice v1.x to InvoicePlane.  
-Please follow the instructions at the [wiki page](Moving_from-FI).
+Please follow the instructions at the [wiki page](Moving-from-FI).
 
 ---
 
 ## About InvoicePlane
-* [Requirements](About_Requirements)
-* [Help Developing](About_Development)
-* [Changelog](About_Changelog)
-* [License](About_License)
+* [Requirements](About:-Requirements)
+* [Help Developing](About:-Development)
+* [Changelog](About:-Changelog)
+* [License](About:-License)
 
 ## Getting Started
-* [Installation](Starting_Installation)
-* [Quick Start Guide](Starting_Quickstart)
+* [Installation](Starting:-Installation)
+* [Quick Start Guide](Starting:-Quickstart)
 
 ## Guides
-* [Clients](Guides_Clients)
-* [Quotes](Guides_Quotes)
-* [Invoices](Guides_Invoices)
-* [Recurring Invoices](Guides_Recurring_Invoices)
-* [Payments](Guides_Payments)
-* [Tax Rates](Guides_Taxrates)
-* [User Accounts](Guides_Useraccounts)
-* [Email Templates](Guides_Email_Templates)
+* [Clients](Guides:-Clients)
+* [Quotes](Guides:-Quotes)
+* [Invoices](Guides:-Invoices)
+* [Recurring Invoices](Guides:-Recurring-Invoices)
+* [Payments](Guides:-Payments)
+* [Tax Rates](Guides:-Taxrates)
+* [User Accounts](Guides:-Useraccounts)
+* [Email Templates](Guides:-Email-Templates)
 
 ## System
-* [Custom Fields](System_Customfields)
-* [Importing Data](System_Importing_Data)
-* [Invoice Groups](System_Invoicegroups)
-* [Localization](System_Localization)
+* [Custom Fields](System:-Customfields)
+* [Importing Data](System:-Importing_Data)
+* [Invoice Groups](System:-Invoicegroups)
+* [Localization](System:-Localization)
