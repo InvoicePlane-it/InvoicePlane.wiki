@@ -18,27 +18,27 @@ Please follow the instructions at the [wiki page](Migrate-from-FI).
 ---
 
 ### About InvoicePlane
-* [Requirements](About---Requirements)
+* [Requirements](Requirements)
 * [Help Developing](Development)
-* [Changelog](About---Changelog)
-* [License](About---License)
+* [Changelog](Changelog)
+* [License](License)
 
 ### Getting Started
-* [Installation](Starting---Installation)
-* [Quick Start Guide](Starting---Quickstart)
+* [Installation](Installation)
+* [Quick Start Guide](Quickstart)
 
 ### Guides
-* [Clients](Guides---Clients)
-* [Quotes](Guides---Quotes)
-* [Invoices](Guides---Invoices)
-* [Recurring Invoices](Guides---Recurring-Invoices)
-* [Payments](Guides---Payments)
-* [Tax Rates](Guides---Taxrates)
-* [User Accounts](Guides---Useraccounts)
-* [Email Templates](Guides---Email-Templates)
+* [Clients](Clients)
+* [Quotes](Quotes)
+* [Invoices](Invoices)
+* [Recurring Invoices](Recurring-Invoices)
+* [Payments](Payments)
+* [Tax Rates](Taxrates)
+* [User Accounts](Useraccounts)
+* [Email Templates](Email-Templates)
 
 ### System
-* [Custom Fields](System---Customfields)
-* [Importing Data](System---Importing_Data)
-* [Invoice Groups](System---Invoicegroups)
-* [Localization](System---Localization)
+* [Custom Fields](Customfields)
+* [Importing Data](Importing_Data)
+* [Invoice Groups](Invoicegroups)
+* [Localization](Localization)
