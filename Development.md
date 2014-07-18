@@ -4,7 +4,8 @@ If you want to help signup for a GitHub account so you can add issues, ideas etc
 
 ## Access the development files
 
-**Clone via Git**
+**Clone via Git**  
+
 Using SSH
 ```
 git clone git@github.com:InvoicePlane/InvoicePlane.git
