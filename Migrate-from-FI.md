@@ -7,7 +7,9 @@ Actually you don't have to make a full backup of your FusionInvoice setup but we
 1. Make a complete copy of the folder that holds your installation.
 
 ### Use the Migrationtool
-[Download the Migrationtool](https://github.com/InvoicePlane/Migrationtool/archive/master.zip) and unzip it to any directory on your webserver or your local machine.
+[Download the Migrationtool](https://github.com/InvoicePlane/Migrationtool/archive/master.zip) and unzip it to any directory on your webserver or your local machine.   
+Please do **not** use the migration tool in a sub directory like `yourapp.com/migrationtool/`!  
+
 Make sure you can access the tool from your browser and follow the instructions of the tool.  
 The tool will convert the database so it can be used by InvoicePlane.
 
