@@ -10,6 +10,9 @@ Actually you don't have to make a full backup of your FusionInvoice setup but we
 [Download the Migrationtool](https://github.com/InvoicePlane/Migrationtool/archive/master.zip) and unzip it to any directory on your webserver or your local machine.   
 
 <!-- ---it---originale- If you want to run the tool in a subdirectory please set the directory in the `config.php` file. --> 
+<!-- ---it---inizio -->
+If you want you can run the tool in a subdirectory.
+<!-- ---it---fine -->
 Please do **not** use multiple directories like `yourdomain.com/tools/migration/migrationtool` as the tool only supports one directory at the moment.
 
 Make sure you can access the tool from your browser and follow the instructions of the tool.  
