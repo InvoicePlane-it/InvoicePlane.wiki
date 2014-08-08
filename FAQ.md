@@ -1,4 +1,4 @@
-* [I copied the app to my webserver but I get blank pages / an error 404 or 500.](#0001)
+* [I copied the app to my webserver but I get blank pages / an error 404 or 500.](#i-copied-the-app-to-my-webserver-but-i-get-blank-pages--an-error-404-or-500)
 
 ---
 
