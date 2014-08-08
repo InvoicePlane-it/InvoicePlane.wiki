@@ -1,5 +1,3 @@
-### InvoicePlane Documentation
-
 ### Contents
   
 1. [About InvoicePlane](#about-invoiceplane)
