@@ -1,4 +1,4 @@
-**Need help / support?**
+**Need help / support?**  
 Please take a look at the wiki or join our community:
 
 [![Forums](https://invoiceplane.com/content/badges/badge_forums.png)](https://forums.invoiceplane.com/)   
