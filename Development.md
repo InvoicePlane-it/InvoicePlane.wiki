@@ -1,10 +1,10 @@
 **InvoicePlane is an open source application and everyone can help developing.**  
 
-If you want to help signup for a GitHub account so you can add issues.
-
 ### Project Planning
 
-Please see our [Trello Board](https://trello.com/b/vlhyLmJy/invoiceplane-development) for more information about the recent development planning.
+If you want to help signup for a GitHub account so you can add issues.
+
+Please see our [Trello Board](https://trello.com/b/vlhyLmJy/invoiceplane-development) for more information about the development planning.
 
 Voting on feature requests / issues is powered by our Uservoice portal:
 
