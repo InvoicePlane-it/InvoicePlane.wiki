@@ -43,7 +43,7 @@ You can also join our community to get help or spread you ideas:
 [![Freenode](https://invoiceplane.com/content/badges/badge_freenode.png)](irc://irc.freenode.net/InvoicePlane)  
 
   
-For **Feature Requests** please use our feedback system powered by Uservoice:  
+Voting for Feature Requests is powered by Uservoice:  
 
 [![Uservoice](https://invoiceplane.com/content/badges/badge_uservoice.png)](https://invoiceplane.uservoice.com)
 
