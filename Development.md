@@ -1,8 +1,16 @@
 **InvoicePlane is an open source application and everyone can help developing.**  
 
-If you want to help signup for a GitHub account so you can add issues, ideas etc.  
+If you want to help signup for a GitHub account so you can add issues.
 
-## Access the development files
+### Project Planning
+
+Please see our [Trello Board](https://trello.com/b/vlhyLmJy/invoiceplane-development) for more information about the recent development planning.
+
+Voting on feature requests / issues is powered by our Uservoice portal:
+
+[![Uservoice](https://invoiceplane.com/content/badges/badge_uservoice.png)](https://invoiceplane.uservoice.com)
+
+### Access the development files
 
 **Clone via Git**  
 
@@ -18,7 +26,7 @@ https://github.com/InvoicePlane/InvoicePlane.git
 git checkout development
 ```
 
-## Versioning and Branching Model
+### Versioning and Branching Model
 
 InvoicePlane is following this versioning and branching model:
 
