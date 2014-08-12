@@ -4,11 +4,7 @@
 
 If you want to help signup for a GitHub account so you can add issues.
 
-Please see our [Trello Board](https://trello.com/b/vlhyLmJy/invoiceplane-development) for more information about the development planning.
-
-Voting on feature requests / issues is powered by our Uservoice portal:
-
-[![Uservoice](https://invoiceplane.com/content/badges/badge_uservoice.png)](https://invoiceplane.uservoice.com)
+Please see our [Trello Organization](https://trello.com/invoiceplane) for more information about the development planning.
 
 ### Access the development files
 
