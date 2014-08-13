@@ -13,6 +13,8 @@ If you want to help signup for a GitHub account so you can add issues.
 
 Please see our [Trello Organization](https://trello.com/invoiceplane) for more information about the development planning.
 
+===
+
 ### Access the development files
 
 **Clone via Git**  
@@ -28,6 +30,8 @@ Using HTTPS
 https://github.com/InvoicePlane/InvoicePlane.git
 git checkout development
 ```
+
+===
 
 ### Versioning and Branching Model
 
@@ -45,6 +49,8 @@ git checkout development
 * **future** - With features for the next major release (version x)
 
 More information can be found in this [blog post](http://nvie.com/posts/a-successful-git-branching-model/).
+
+===
 
 ### Pull Requests
 
