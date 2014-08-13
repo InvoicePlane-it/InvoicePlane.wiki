@@ -35,7 +35,8 @@ InvoicePlane is a self-hosted open source application for managing your quotes, 
 ===
 
 ### Support & Community
-For support please take a look a the [Wiki](wiki) or the [FAQ](FAQ) page.   
+For support please take a look a the **[Wiki](wiki)** or the **[FAQ](FAQ)** page.   
+
 You can also join our community to get help or spread you ideas:
 
 [![Forums](https://invoiceplane.com/content/badges/badge_forums.png)](https://forums.invoiceplane.com/)   
