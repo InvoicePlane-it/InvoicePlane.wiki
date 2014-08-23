@@ -7,6 +7,8 @@
 5. [Help Developing](#development)
 6. [Moving from FusionInvoice to InvoicePlane](#move-from-fusioninvoice-to-invoiceplane)
 
+Looking for the changelog? [Here it is](Changelog).
+
 ===
 
 ### About InvoicePlane
