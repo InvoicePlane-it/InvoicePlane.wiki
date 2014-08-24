@@ -3,9 +3,10 @@
 1. [About InvoicePlane](#about-invoiceplane)
 2. [Requirements](#requirements)
 3. [Quickstart](#quickstart)
-4. [Support & Community](#support--community)
-5. [Help Developing](#development)
-6. [Moving from FusionInvoice to InvoicePlane](#move-from-fusioninvoice-to-invoiceplane)
+4. [Updates](#updates)
+5. [Support & Community](#support--community)
+6. [Help Developing](#development)
+7. [Moving from FusionInvoice to InvoicePlane](#move-from-fusioninvoice-to-invoiceplane)
 
 Looking for the changelog? [Here it is](Changelog).
 
@@ -33,6 +34,12 @@ InvoicePlane is a self-hosted open source application for managing your quotes, 
 1. Download the [latest version](https://github.com/InvoicePlane/InvoicePlane/archive/master.zip)
 2. Extract the package and copy all files to your webserver / webspace. Don't forget to copy the `.htaccess` file!
 3. Open `http://your-invoiceplane-domain.com/setup` and follow the instructions.
+
+===
+
+### Updates
+
+Please visit the **[Updates](updates)** wiki page for a full updates guide.
 
 ===
 
