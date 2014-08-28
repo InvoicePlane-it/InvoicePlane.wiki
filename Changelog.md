@@ -1,5 +1,10 @@
+## v1.0.2
+_released 08/28/2014_
+
+* Hotfix release for issues with tax rates and sum in quotes and invoices.
+
 ## v1.0.1
-_Initial version, released 07/12/2014_
+_released 08/23/2014_
 
 **General**
 * Ping question after the setup removed
