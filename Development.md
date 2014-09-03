@@ -4,6 +4,7 @@
 * [Access the development files](#access-the-development-files)
 * [Versioning and Branching Model](#versioning-and-branching-model)
 * [Pull Requests](#pull-requests)
+* [PhpStorm License](#phpstorm-license)
 
 ---
 
@@ -55,3 +56,9 @@ More information can be found in this [blog post](http://nvie.com/posts/a-succes
 ### Pull Requests
 
 Please **DO NOT** submit any pull requests to `master`. Use the suitable branch (see above) instead.
+
+===
+
+### PhpStorm License
+
+If you want to use [PhpStorm](http://www.jetbrains.com/phpstorm/) to help developing InvoicePlane, feel free to contact us at mail@invoiceplane.com for a free license.
