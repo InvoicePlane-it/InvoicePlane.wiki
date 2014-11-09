@@ -7,11 +7,14 @@ _released 11/09/2014_
 * VAT ID / tax code functionality added
 * Password reset from login screen
 * IP will remember your login for a longer time now
+* Custom.css added for your own styles
 
 **Enhancements**
 * Invoice / quote amounts can now be higher (eg. 1.000.000.000)
 * .gitignore for better development added
 * Dashboard invoice / quote overview layout changed
+* PDF engine updated to latest version
+* Some smaller UI changes
  
 **Bugs**
 * Alert messages on login screen fixed
