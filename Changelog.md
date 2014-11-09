@@ -11,6 +11,7 @@ _released 11/09/2014_
 **Enhancements**
 * Invoice / quote amounts can now be higher (eg. 1.000.000.000)
 * .gitignore for better development added
+* Dashboard invoice / quote overview layout changed
  
 **Bugs**
 * Alert messages on login screen fixed
