@@ -1,3 +1,23 @@
+## v1.1.0
+_released 11/09/2014_
+
+**New Features**
+* Check for new updates added to the system settings
+* You can set a default subject for email templates now
+* VAT ID / tax code functionality added
+* Password reset from login screen
+* IP will remember your login for a longer time now
+
+**Enhancements**
+* Invoice / quote amounts can now be higher (eg. 1.000.000.000)
+* .gitignore for better development added
+ 
+**Bugs**
+* Alert messages on login screen fixed
+* Layout issues on pdf templates fixed
+* Invoice save bug fixed
+* Add quote tax button fixed
+
 ## v1.0.2
 _released 08/28/2014_
 
