@@ -1,3 +1,14 @@
+## v1.1.1
+_released 12/21/2014_
+
+**Enhancements**
+* Some smaller UI changes
+* Set default value for type of template
+ 
+**Bugs**
+* Fixed wrong VAT and tax ID in quote templates
+* Fixed problems with PHP short tags
+
 ## v1.1.0
 _released 11/09/2014_
 
