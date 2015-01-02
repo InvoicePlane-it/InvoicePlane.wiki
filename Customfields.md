@@ -25,6 +25,8 @@ The client form with the new custom field
 
 ### Adding Custom Fields to Invoice Templates
 
+The templates are located here: `/application/views/invoice_templates/{pdf, public}`
+
 Simply creating the custom field won't place it on our invoice. We still need to modify the invoice template to do so.
 
 To output this value to an invoice, take note of the Column value (in this case it's `client_custom_tax_id_number`). Edit an invoice template and add the following line where you'd like it to display:
