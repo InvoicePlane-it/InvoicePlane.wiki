@@ -21,6 +21,8 @@ InvoicePlane is a self-hosted open source application for managing your quotes, 
 ### Requirements
 
 * A webhost or server with:    
+  + Apache > 2.2
+  + mod_rewrite enabled (+ AllowOverride set to FileInfo or All)
   + PHP > 5.3.0
   + MySQL > 4.x
   + mCrypt Extension activated [(HowTo)](http://aryo.lecture.ub.ac.id/easy-install-php-mcrypt-extension-on-ubuntu-linux/)
