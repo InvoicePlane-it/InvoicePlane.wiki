@@ -8,7 +8,8 @@
 6. [Help Developing](#development)
 7. [Moving from FusionInvoice to InvoicePlane](#move-from-fusioninvoice-to-invoiceplane)
 
-Looking for the changelog? [Here it is](Changelog).
+Looking for the changelog? [Here it is](Changelog).    
+You can find the complete wiki [here](wiki).
 
 ===
 
@@ -47,6 +48,8 @@ Please visit the **[Updates](updates)** wiki page for a full updates guide.
 
 ### Support & Community
 For support please take a look a the **[Wiki](wiki)** or the **[FAQ](FAQ)** page.   
+
+Want to know what are the plans for InvoicePlane? Take a look at the [Roadmap](Roadmap).
 
 You can also join our community to get help or spread you ideas:
 
