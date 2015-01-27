@@ -1,3 +1,22 @@
+## v1.1.2
+_released 01/27/2015_
+
+**Enhancements**
+* jQuery, Bootstrap, Modernizer were updated
+* Invoices are now sorted by their ID
+* Settings page tabs are now displayed on top of the page
+* UI improvements for invoice and quote tables
+* Updatechecks will now use https
+* Empty custom fields are now removed from the client details
+* Sidebar with fixed height and UI
+* Favicon added
+* amounts are now displayed correctly
+* Other various smaller UI improvements
+ 
+**Bugs**
+* Fixed cancel send email button
+* Fixed timezone errors
+
 ## v1.1.1
 _released 12/21/2014_
 
