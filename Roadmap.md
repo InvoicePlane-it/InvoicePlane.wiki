@@ -9,9 +9,9 @@
 ### General
 
 **Jan 2015**
-* Publish the new IP website
+* ~~Publish the new IP website~~
+* ~~(Start working on own Feature Tracker)~~
 * Publish a InvoicePlane "Corporate Design Handbook"
-* (Start working on own Feature Tracker)
 
 **Feb 2015**
 * Publish new IP Wiki
@@ -24,7 +24,7 @@
 ### v1 Roadmap
 
 **Jan 2015**
-* Release of v1.1.2
+* ~~Release of v1.1.2~~
 
 **Feb 2015**
 * Start survey for features for feature-version (v1.3.0)
