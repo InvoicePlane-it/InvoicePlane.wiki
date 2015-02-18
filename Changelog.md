@@ -1,3 +1,32 @@
+## v1.2.0
+_released 02/xx/2015_
+
+**New Features**
+* Items are replaced by products with full category (family) and purchase price support
+* Support for credit invoices added
+* Invoices can now only be deleted under certain circumstances 
+* Ability to choose a default country for clients
+* Sidebar is now disabled by default, you can enable it in the settings
+* Ability to choose an own title for the browser window
+* InvoicePlane sends a mail to the administrator if a quote was rejected / approved
+* Client payments are now shown in the client details
+* Amounts can now be displayed in a monospace font
+* The update check was improved and InvoicePlane news will be displayed on the settings page
+* Ability to set a custom footer for invoice pdf files with support for HTML and CSS
+
+**Enhancements**
+* Invoices are sorted by their ID
+* InvoicePlane now uses the Noto font
+* Assets were updated
+* URL keys are now 15 characters long (before: 32)
+ 
+**Bugs**
+* Sidebar width and height fixed
+* Fixed responsive tables on mobile devices
+* Fix for wrong working cancel button
+* Various language fixes
+* Various other small UI and design fixes
+
 ## v1.1.2
 _released 01/27/2015_
 
