@@ -1,5 +1,5 @@
 ## v1.2.0
-_released 02/xx/2015_
+_released 02/22/2015_
 
 **New Features**
 * Items are replaced by products with full category (family) and purchase price support
