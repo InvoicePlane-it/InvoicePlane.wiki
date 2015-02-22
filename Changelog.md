@@ -5,6 +5,7 @@ _released 02/xx/2015_
 * Items are replaced by products with full category (family) and purchase price support
 * Support for credit invoices added
 * Invoices can now only be deleted under certain circumstances 
+* Ability to set a period for quote / invoice overviews on dashboard
 * Ability to choose a default country for clients
 * Sidebar is now disabled by default, you can enable it in the settings
 * Ability to choose an own title for the browser window
