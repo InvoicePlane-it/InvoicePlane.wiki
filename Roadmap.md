@@ -12,7 +12,7 @@
 * ~~Publish the new IP website~~
 * ~~(Start working on own Feature Tracker)~~
 
-**Feb 2015**
+**Mar 2015**
 * Publish new IP Wiki
 * Publish a InvoicePlane "Corporate Design Handbook"
 
@@ -24,8 +24,8 @@
 * ~~Release of v1.1.2~~
 
 **Feb 2015**
-* Start survey for features for feature-version (v1.3.0)
-* Release of v1.2.0
+* ~~Start survey for features for feature-version (v1.3.0)~~
+* ~~Release of v1.2.0~~
 
 **Apr-May 2015**
 * Release of v1.3.0
