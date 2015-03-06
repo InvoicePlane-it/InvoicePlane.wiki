@@ -8,8 +8,8 @@
 6. [Help Developing](#development)
 7. [Moving from FusionInvoice to InvoicePlane](#move-from-fusioninvoice-to-invoiceplane)
 
-Looking for the changelog? [Here it is](Changelog).    
-You can find the complete wiki [here](wiki).
+Looking for the changelog? [Here it is](https://wiki.invoiceplane.com/en/1.0/general/changelog).    
+You can find the complete wiki [here](https://wiki.invoiceplane.com).
 
 ===
 
@@ -42,12 +42,12 @@ InvoicePlane is a self-hosted open source application for managing your quotes, 
 
 ### Updates
 
-Please visit the **[Updates](updates)** wiki page for a full updates guide.
+Please visit the **[Updates](https://wiki.invoiceplane.com/en/1.0/getting-started/updating-ip)** wiki page for a full updates guide.
 
 ===
 
 ### Support & Community
-For support please take a look a the **[Wiki](wiki)** or the **[FAQ](FAQ)** page.   
+For support please take a look a the **[Wiki](https://wiki.invoiceplane.com)** or the **[FAQ](FAQ)** page.   
 
 Want to know what are the plans for InvoicePlane? Take a look at the [Roadmap](Roadmap).
 
@@ -60,10 +60,10 @@ You can also join our community to get help or spread you ideas:
 ===
 
 ### Development
-If you want to help developing please take a look at the [_Help Developing_](Development) page.
+If you want to help developing please take a look at [_InvoicePlane.com/development_](https://invoiceplane.com/development).
 
 ===
 
 ### Move from FusionInvoice to InvoicePlane
 You are able to move from FusionInvoice v1.x to InvoicePlane.  
-Please follow the instructions at the [wiki page](Migrate-from-FI).
+Please follow the instructions at the [wiki page](https://wiki.invoiceplane.com/en/1.0/system/upgrade-from-fusioninvoice).
