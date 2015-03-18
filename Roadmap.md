@@ -13,7 +13,7 @@
 * ~~(Start working on own Feature Tracker)~~
 
 **Mar 2015**
-* Publish new IP Wiki
+* ~~Publish new IP Wiki~~
 * Publish a InvoicePlane "Corporate Design Handbook"
 
 ===
