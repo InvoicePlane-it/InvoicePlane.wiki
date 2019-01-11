@@ -1,2 +1,2 @@
-- [Guida InvoicePlane internazionale](https://wiki.invoiceplane.com/)
+- [Guida InvoicePlane internazionale](https://wiki.invoiceplane.com/en/1.5/)
 - [Guida Fattura elettronica](https://github.com/InvoicePlane-it/InvoicePlane/wiki/Fattura-elettronica)
