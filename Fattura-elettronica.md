@@ -31,7 +31,7 @@ Elenco campi da aggiungere:
 Utente
 </td>
 <td>
-<a href="https://github.com/s2software/fatturapa/wiki/Costanti#regime-fiscale" target="_blank">
+<a href="https://github.com/s2software/fatturapa/wiki/Costanti#regime-fiscale">
 Codice regime fiscale FatturaPA
 </a>
 </td>
