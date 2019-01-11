@@ -31,7 +31,9 @@ Elenco campi da aggiungere:
 Utente
 </td>
 <td>
-[Codice regime fiscale FatturaPA](https://github.com/s2software/fatturapa/wiki/Costanti#regime-fiscale)
+<a href="https://github.com/s2software/fatturapa/wiki/Costanti#regime-fiscale" target="_blank">
+Codice regime fiscale FatturaPA
+</a>
 </td>
 <td>
 Testo
@@ -67,7 +69,9 @@ IT_UTENTE_PROGR_XML_ID
 Cliente
 </td>
 <td>
-[Codice formato FatturaPA](https://github.com/s2software/fatturapa/wiki/Costanti#formato-trasmissione)
+<a href="https://github.com/s2software/fatturapa/wiki/Costanti#formato-trasmissione">
+Codice formato FatturaPA
+</a>
 </td>
 <td>
 Testo
