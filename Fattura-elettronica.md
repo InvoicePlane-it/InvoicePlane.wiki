@@ -1,6 +1,8 @@
 ## Predisposizione campi personalizzati
 Prima di procedere, è necessario aggiungere alcuni [campi personalizzati](https://wiki.invoiceplane.com/en/1.5/settings/custom-fields), corrispondenti ad alcuni campi richiesti nel formato XML FatturaPA.
 
+Ad oggi non è possibile impostare una stringa "chiave" per identificare un campo aggiuntivo ([richiesta feature](https://community.invoiceplane.com/t/topic/7501)). Per ovviare a ciò, ogni ID di campo aggiuntivo deve essere mappato sulla rispettiva costante nel file `ipconfig.php`. (Nota: l'Id del campo aggiuntivo si trova nella barra degli indirizzi aprendolo in modifica - è il numero alla fine dell'URL)
+
 Elenco campi da aggiungere:
 <table>
 <thead>
@@ -17,6 +19,9 @@ Elenco campi da aggiungere:
 <td>
 <strong>Posizione</strong> (consigliato)
 </td>
+<td>
+<strong>Costante in ipconfig.php
+</td>
 </tr>
 </thead>
 <tbody>
@@ -26,13 +31,16 @@ Elenco campi da aggiungere:
 Utente
 </td>
 <td>
-Codice regime fiscale FatturaPA
+[Codice regime fiscale FatturaPA](https://github.com/s2software/fatturapa/wiki/Costanti#regime-fiscale)
 </td>
 <td>
 Testo
 </td>
 <td>
 Informazioni fiscali
+</td>
+<td>
+IT_UTENTE_REGIMEFISC_ID
 </td>
 </tr>
 
@@ -49,6 +57,9 @@ Testo
 <td>
 Informazioni fiscali
 </td>
+<td>
+IT_UTENTE_PROGR_XML_ID
+</td>
 </tr>
 
 <tr>
@@ -56,13 +67,16 @@ Informazioni fiscali
 Cliente
 </td>
 <td>
-Codice formato FatturaPA
+[Codice formato FatturaPA](https://github.com/s2software/fatturapa/wiki/Costanti#formato-trasmissione)
 </td>
 <td>
 Testo
 </td>
 <td>
 Informazioni fiscali
+</td>
+<td>
+IT_CLIENTE_FORMATO_XML_ID
 </td>
 </tr>
 
@@ -79,6 +93,9 @@ Testo
 <td>
 Informazioni fiscali
 </td>
+<td>
+IT_CLIENTE_SDI_CODICE_ID
+</td>
 </tr>
 
 <tr>
@@ -94,7 +111,24 @@ Testo
 <td>
 Informazioni fiscali
 </td>
+<td>
+IT_CLIENTE_SDI_PEC_ID
+</td>
 </tr>
 
 </tbody>
 </table>
+
+## Impostazioni aggiuntive ipconfig.php
+Nella versione originale di InvoicePlane non esiste la possibilità di definire campi personalizzati per i metodi di pagamento. Ecco come abbiamo risolto:
+Definire Codice da scrivere nell'XML associato al metodo di pagamento (quello selezionato in fattura) in questo modo:
+
+`IT_METODO_PAGAMENTO_ID_<ID>_CODICE=MP05`
+
+
+(Sostituire `<ID>` con l'ID del metodo di pagamento (Nota: l'Id del metodo di pagamento si trova nella barra degli indirizzi aprendolo in modifica - è il numero alla fine dell'URL)
+
+[Vedi codici modalità di pagamento](https://github.com/s2software/fatturapa/wiki/Costanti#modalit%C3%A0-pagamento)
+
+## Esempio costanti ipconfig.php
+Vedi il file `ipconfig.php.example` disponibile nell'edizione italiana di InvoicePlane (dalla v. 1.5.9_it).
