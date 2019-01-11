@@ -1,2 +1,2 @@
-- <a href="https://wiki.invoiceplane.com/" target="_blank">Guida InvoicePlane internazionale</a>
-- <a href="https://github.com/InvoicePlane-it/InvoicePlane/wiki/Fattura-elettronica" target="_blank">Guida Fattura elettronica</a>
+- [Guida InvoicePlane internazionale](https://wiki.invoiceplane.com/)
+- [Guida Fattura elettronica](https://github.com/InvoicePlane-it/InvoicePlane/wiki/Fattura-elettronica)
