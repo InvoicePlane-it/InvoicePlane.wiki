@@ -1,1 +1,2 @@
-Please visit [Wiki.InvoicePlane.com](https://wiki.invoiceplane.com/en/1.0) for the complete Wiki.
+- <a href="https://wiki.invoiceplane.com/" target="_blank">Guida InvoicePlane internazionale</a>
+- <a href="https://github.com/InvoicePlane-it/InvoicePlane/wiki/Fattura-elettronica" target="_blank">Guida Fattura elettronica</a>
