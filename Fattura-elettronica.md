@@ -136,3 +136,15 @@ Definire Codice da scrivere nell'XML associato al metodo di pagamento (quello se
 
 ## Esempio costanti ipconfig.php
 Vedi il file `ipconfig.php.example` disponibile nell'edizione italiana di InvoicePlane (dalla v. 1.5.9_it).
+
+## Generazione XML
+La generazione avviene dal menu fattura (in elenco o aprendo una fattura), selezionando la voce **_Genera XML_**
+
+## Fattura elettronica dalla versione internazionale
+Se non stai utilizzando l'edizione italiana, per esportare gli XML dalla versione internazionale, è copiare dall'edizione italiana e sovrascrivere i seguenti file/cartelle:
+- `application/language/italian/custom_lang.php`
+- `application/libraries/fatturapa`
+- `application/modules/invoices/controller/Invoices.php`
+- `application/modules/invoices/views/partial_invoice_table.php`
+- `application/modules/invoices/views/view.php`
+- `ipconfig.php.examle`
