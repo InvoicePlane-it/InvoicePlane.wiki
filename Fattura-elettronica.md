@@ -51,6 +51,26 @@ IT_UTENTE_REGIMEFISC_ID
 Utente
 </td>
 <td>
+<a href="https://github.com/s2software/fatturapa/wiki/Costanti#natura-motivo-iva-non-indicata">
+Natura motivo IVA non indicata
+</a>
+</td>
+<td>
+Testo
+</td>
+<td>
+Informazioni fiscali
+</td>
+<td>
+IT_UTENTE_NATURA_IVA0_ID
+</td>
+</tr>
+
+<tr>
+<td>
+Utente
+</td>
+<td>
 Progressivio prossimo XML
 </td>
 <td>
